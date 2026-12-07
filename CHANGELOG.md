@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `apps/qtcloud-auth/src/studio` 增加「系统账号」页：管理员登录后列出系统全部账号；provider 新增 `GET /admin/users` 支撑该页
 - `apps/qtcloud-auth/src/lite` 修复登录遇网关 5xx（RDS 冷启动）直接报失败的问题，改为提示唤醒并自动重试（`lite/v0.1.0-alpha.2`）
 - `apps/qtcloud-auth/src/lite` 上站 `lite.auth.cloud.quanttide.com`（`deploy-lite.yml` + `manifests/terraform/lite.tf`：私有 OSS 桶 + CDN 私有回源 + 强制 HTTPS + DNS；acme.sh 单域名证书），首个 tag `lite/v0.1.0-alpha.1`
 - `apps/qtaccount`（量潮账号中心）下线：仓库移交 quanttide-archive 归档，域名 `account.quanttide.com` 与 OSS 桶 `qtaccount-studio` 已清空
