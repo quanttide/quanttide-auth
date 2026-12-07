@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `apps/qtcloud-auth/src/lite` 上站 `lite.auth.cloud.quanttide.com`（`deploy-lite.yml` + `manifests/terraform/lite.tf`：私有 OSS 桶 + CDN 私有回源 + 强制 HTTPS + DNS；acme.sh 单域名证书），首个 tag `lite/v0.1.0-alpha.1`
 - `apps/qtaccount`（量潮账号中心）下线：仓库移交 quanttide-archive 归档，域名 `account.quanttide.com` 与 OSS 桶 `qtaccount-studio` 已清空
 - `apps/qtcloud-auth/src/lite` 改用 React + Vite + TypeScript（lite 家族惯例），下线 Flutter 客户端；页面自 qtaccount 账号侧迁入
 - 移除子模块 `apps/qtaccount`（量潮账号中心）：已拆分迁移（账号侧 → qtcloud-auth/src/lite，钱包侧 → qtcloud-pay/src/lite），仓库保留待重新规划
