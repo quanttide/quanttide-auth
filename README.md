@@ -39,7 +39,7 @@
 | `docs/essay` | 身份认证札记 (git submodule → quanttide-essay-of-authorization-engineering) |
 | `docs/gallery` | 身份认证案例集 (git submodule → quanttide-gallery-of-authorization-engineering) |
 
-> 原子模块 `apps/qtaccount`（量潮账号中心）已拆分迁移并移除子模块引用，仓库保留待重新规划：账号侧 → `qtcloud-auth/src/lite`，钱包侧 → `qtcloud-pay/src/lite`。
+> 原子模块 `apps/qtaccount`（量潮账号中心）已下线：账号侧 → `qtcloud-auth/src/lite`，钱包侧 → `qtcloud-pay/src/lite`；仓库移交 quanttide-archive 归档，域名 `account.quanttide.com` 与 OSS 桶 `qtaccount-studio` 已清空。
 
 ## 许可
 
