@@ -4,6 +4,8 @@
 
 ### 变更
 
+- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与六条带证伪条件的判断
+
 - `apps/qtcloud-auth/src/lite` 登录接入收进 toolkit：改用 npm 包 `quanttide-auth`（`0.1.0-alpha.1`）的 `AuthClient`，删除手写 authService/accountApi（约 150 行）；toolkit 本体在 `packages/quanttide-auth-toolkit/packages/typescript`（首个使用方即 qtcloud-auth lite，后续其他平台按安排接入）
 - `packages/quanttide-auth-toolkit` 新增 TypeScript 客户端接入包 `packages/typescript`（npm 包 `quanttide-auth`）：`AuthClient` 登录（含冷启动唤醒重试 3×3s）、token 本地存储、JWT 身份解析、账号信息与改昵称/改密码；契约文档补「客户端接入」节
 - `apps/qtcloud-auth/src/studio` 修复登录遇网关 5xx（RDS 冷启动）直接报失败的问题，改为提示唤醒并自动重试（`studio/v0.1.0-alpha.3`，版本 `0.1.0-alpha.3+3`）
