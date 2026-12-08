@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `apps/qtcloud-auth` provider `0.1.0-beta.3`：运维端点新增 `PUT /admin/users/{login}/email`（改邮箱，邮箱作为登录凭证随之切换）
 - `apps/qtcloud-auth` provider `0.1.0-beta.2`：运维端点新增 `PUT /admin/users/{login}/username`（改用户名，ID 与手机号等登录凭证不变）
 - `apps/qtcloud-auth/src/studio` 上站 `studio.auth.cloud.quanttide.com`（首版 `studio/v0.1.0-alpha.2`：管理后台 Web 版，管理员登录查看系统账号）
 - `apps/qtcloud-auth/src/studio` 增加「系统账号」页：管理员登录后列出系统全部账号；provider 新增 `GET /admin/users` 支撑该页
