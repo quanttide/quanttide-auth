@@ -9,6 +9,7 @@
 - `docs/specification` 新增 `definitions/index.md`：Auth 前缀命名规则与 AuthUser、AuthOrg、AuthOrgUser 定义
 - 概念拆分「关系与权力」：`data/intention` orgs 增「用户与成员」节（用户是关系，成员是权力）；`docs/specification` AuthOrgUser 改为组织的用户（可外部可内部）、新增 OrgMember；`data/insight` plan/roles/identity 对齐成员门槛与可重绑主体
 - 更名与角色定级：OrgMember → AuthOrgMember（对齐 Auth 前缀规则）；组织角色改 owner / member / user 三级，spec definitions 新增「角色」节，insight / intention 同步
+- `data/roadmap` 新增 `orgs/index.md`：组织功能三阶段与二期储备，README 文档索引同步
 
 - `apps/qtcloud-auth/src/lite` 登录接入收进 toolkit：改用 npm 包 `quanttide-auth`（`0.1.0-alpha.1`）的 `AuthClient`，删除手写 authService/accountApi（约 150 行）；toolkit 本体在 `packages/quanttide-auth-toolkit/packages/typescript`（首个使用方即 qtcloud-auth lite，后续其他平台按安排接入）
 - `packages/quanttide-auth-toolkit` 新增 TypeScript 客户端接入包 `packages/typescript`（npm 包 `quanttide-auth`）：`AuthClient` 登录（含冷启动唤醒重试 3×3s）、token 本地存储、JWT 身份解析、账号信息与改昵称/改密码；契约文档补「客户端接入」节
