@@ -4,7 +4,7 @@
 
 ### 变更
 
-- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与八条带证伪条件的判断（含主账号是角色不是身份、组织用户可重绑操作人）；术语改为组织用户（org user），补「独立身份、不设独立密码」决定
+- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与八条带证伪条件的判断（含主账号是角色不是身份、组织用户可重绑操作人）；术语改为组织用户（org user），补「独立身份、不设独立密码」决定；后按主题拆为 plan/tokens/roles/identity/lifecycle 五文件，index 只留索引与状态
 - `data/intention` 新增 `orgs/index.md`：组织账号核心设计意图（避免个人拼盘、理清自然人与法人关系）、主账号问题（功能不过重与法人身份并存的平衡）与边界（组织用户不设独立密码）
 - `docs/specification` 新增 `definitions/index.md`：Auth 前缀命名规则与 AuthUser、AuthOrg、AuthOrgUser 定义
 
