@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `packages/quanttide-auth-toolkit` 新增 TypeScript 客户端接入包 `packages/typescript`（npm 包 `quanttide-auth`）：`AuthClient` 登录（含冷启动唤醒重试 3×3s）、token 本地存储、JWT 身份解析、账号信息与改昵称/改密码；契约文档补「客户端接入」节
 - `apps/qtcloud-auth/src/studio` 修复登录遇网关 5xx（RDS 冷启动）直接报失败的问题，改为提示唤醒并自动重试（`studio/v0.1.0-alpha.3`，版本 `0.1.0-alpha.3+3`）
 - `apps/qtcloud-auth` provider `0.1.0-beta.3`：运维端点新增 `PUT /admin/users/{login}/email`（改邮箱，邮箱作为登录凭证随之切换）
 - `apps/qtcloud-auth` provider `0.1.0-beta.2`：运维端点新增 `PUT /admin/users/{login}/username`（改用户名，ID 与手机号等登录凭证不变）
