@@ -4,7 +4,7 @@
 
 ### 变更
 
-- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与六条带证伪条件的判断；术语改为组织用户（org user），补「独立身份、不设独立密码」决定
+- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与七条带证伪条件的判断（含主账号是角色不是身份）；术语改为组织用户（org user），补「独立身份、不设独立密码」决定
 - `data/intention` 新增 `orgs/index.md`：组织账号核心设计意图（避免个人拼盘、理清自然人与法人关系）、主账号问题（功能不过重与法人身份并存的平衡）与边界（组织用户不设独立密码）
 
 - `apps/qtcloud-auth/src/lite` 登录接入收进 toolkit：改用 npm 包 `quanttide-auth`（`0.1.0-alpha.1`）的 `AuthClient`，删除手写 authService/accountApi（约 150 行）；toolkit 本体在 `packages/quanttide-auth-toolkit/packages/typescript`（首个使用方即 qtcloud-auth lite，后续其他平台按安排接入）
