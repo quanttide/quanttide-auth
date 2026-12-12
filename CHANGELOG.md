@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `docs/gallery` 新增 `tenants/index.md`：把已有租户作为多租户案例——公司、实训基地、联盟、创始人、量潮开源社区（特殊租户，托管公开资料）、课堂班级；README 文档索引同步
 - `apps/qtcloud-auth` 删除与代码脱节的仓库级 `ROADMAP.md`，README / terraform / dev-guide 中的引用一并清理
 - `apps/qtcloud-auth` 补 scope 级 `src/studio/CHANGELOG.md`：studio 变更从仓库级 CHANGELOG 迁出，发布状态不再报版本冲突；`src/studio/pubspec.yaml` 去掉自加的构建号 `+4`（版本回到 `0.1.0`，与 `studio/v0.1.0` 标签一致）
 - `apps/qtcloud-auth` provider 新增登录态专用门（`LoginOnlyMiddleware`）：长期令牌不能再铸新令牌、不能批准设备授权，读端点口径不变，三块测试覆盖（`provider/v0.1.1-alpha.4`）
