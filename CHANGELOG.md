@@ -4,7 +4,7 @@
 
 ### 变更
 
-- `docs/gallery` 新增 `tenants/index.md`：租户成员示例（`iGuo` 分属全部六个租户，为默认所有者）；租户名单按 name / label 两字段列六条（量潮开源社区、量潮创新联盟、量潮科技、量潮创始人、量潮实训基地、量潮课堂社区），结论写明租户是主体不是资源实例（创始人为一人公司 OPC，课堂是社区形态的组织）；README 文档索引同步
+- `docs/gallery` 新增 `tenants/index.md`：租户成员示例（`iGuo` 分属全部六个租户，为默认所有者；公司成员为创始人以外所有人的默认成员）；租户名单按 name / label 两字段列六条（量潮开源社区、量潮创新联盟、量潮科技、量潮创始人、量潮实训基地、量潮课堂社区），结论写明租户是主体不是资源实例（创始人为一人公司 OPC，课堂是社区形态的组织）；README 文档索引同步
 - `apps/qtcloud-auth` 删除与代码脱节的仓库级 `ROADMAP.md`，README / terraform / dev-guide 中的引用一并清理
 - `apps/qtcloud-auth` 补 scope 级 `src/studio/CHANGELOG.md`：studio 变更从仓库级 CHANGELOG 迁出，发布状态不再报版本冲突；`src/studio/pubspec.yaml` 去掉自加的构建号 `+4`（版本回到 `0.1.0`，与 `studio/v0.1.0` 标签一致）
 - `apps/qtcloud-auth` provider 新增登录态专用门（`LoginOnlyMiddleware`）：长期令牌不能再铸新令牌、不能批准设备授权，读端点口径不变，三块测试覆盖（`provider/v0.1.1-alpha.4`）
