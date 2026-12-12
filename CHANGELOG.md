@@ -4,12 +4,12 @@
 
 ### 变更
 
-- `data/insight` 新增 `orgs/index.md`：组织方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与八条带证伪条件的判断（含主账号是角色不是身份、成员可重绑操作人）；术语改为组织用户（org user），后拆分为 AuthOrgUser（可外可内）与 OrgMember，补「独立身份、不设独立密码」决定；后按主题拆为 plan/tokens/roles/identity/lifecycle 五文件，index 只留索引与状态
-- `data/intention` 新增 `orgs/index.md`：组织账号核心设计意图（避免个人拼盘、理清自然人与法人关系）、主账号问题（功能不过重与法人身份并存的平衡）与边界（组织用户不设独立密码）
-- `docs/specification` 新增 `definitions/index.md`：Auth 前缀命名规则与 AuthUser、AuthOrg、AuthOrgUser 定义
-- 概念拆分「关系与权力」：`data/intention` orgs 增「用户与成员」节（用户是关系，成员是权力）；`docs/specification` AuthOrgUser 改为组织的用户（可外部可内部）、新增 OrgMember；`data/insight` plan/roles/identity 对齐成员门槛与可重绑主体
-- 更名与角色定级：OrgMember → AuthOrgMember（对齐 Auth 前缀规则）；组织角色改 owner / member / user 三级，spec definitions 新增「角色」节，insight / intention 同步
-- `data/roadmap` 新增 `orgs/index.md`：组织功能三阶段与二期储备，README 文档索引同步；根 index.md 阶段总纲改为三阶段标题级索引
+- `data/insight` 新增 `tenants/index.md`：租户方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与八条带证伪条件的判断（含主账号是角色不是身份、成员可重绑操作人）；术语改为租户用户（tenant user），后拆分为 TenantUser（可外可内）与 TenantMember，补「独立身份、不设独立密码」决定；后按主题拆为 plan/tokens/roles/identity/lifecycle 五文件，index 只留索引与状态
+- `data/intention` 新增 `tenants/index.md`：租户账号核心设计意图（避免个人拼盘、理清自然人与法人关系）、主账号问题（功能不过重与法人身份并存的平衡）与边界（租户用户不设独立密码）
+- `docs/specification` 新增 `definitions/index.md`：命名规则（本领域概念名不加领域前缀）与 User、Tenant、TenantUser 定义
+- 概念拆分「关系与权力」：`data/intention` tenants 增「用户与成员」节（用户是关系，成员是权力）；`docs/specification` TenantUser 改为租户的用户（可外部可内部）、新增 TenantMember；`data/insight` plan/roles/identity 对齐成员门槛与可重绑主体
+- 角色定级与术语定名：角色改 owner / member / user 三级，spec definitions 新增「角色」节，insight / intention 同步；命名去前缀——AuthUser / AuthOrg / AuthOrgUser / AuthOrgMember 定为 User / Tenant / TenantUser / TenantMember（中文用户 / 租户 / 租户用户 / 租户成员），概念正本在本领域，域区隔由仓库路径承担；`orgs/` 目录一并改为 `tenants/`
+- `data/roadmap` 新增 `tenants/index.md`：租户功能三阶段与二期储备，README 文档索引同步；根 index.md 阶段总纲改为三阶段标题级索引
 
 - `apps/qtcloud-auth/src/lite` 登录接入收进 toolkit：改用 npm 包 `quanttide-auth`（`0.1.0-alpha.1`）的 `AuthClient`，删除手写 authService/accountApi（约 150 行）；toolkit 本体在 `packages/quanttide-auth-toolkit/packages/typescript`（首个使用方即 qtcloud-auth lite，后续其他平台按安排接入）
 - `packages/quanttide-auth-toolkit` 新增 TypeScript 客户端接入包 `packages/typescript`（npm 包 `quanttide-auth`）：`AuthClient` 登录（含冷启动唤醒重试 3×3s）、token 本地存储、JWT 身份解析、账号信息与改昵称/改密码；契约文档补「客户端接入」节
