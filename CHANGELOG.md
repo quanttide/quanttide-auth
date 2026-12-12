@@ -4,6 +4,7 @@
 
 ### 变更
 
+- `apps/qtcloud-auth` provider 新增登录态专用门（`LoginOnlyMiddleware`）：长期令牌不能再铸新令牌、不能批准设备授权，读端点口径不变，三块测试覆盖（`provider/v0.1.1-alpha.4`）
 - `data/insight` 新增 `tenants/index.md`：租户方案要点、对照源码修正的三处（令牌时长、RS256、PAT 放行）与八条带证伪条件的判断（含主账号是角色不是身份、成员可重绑操作人）；术语改为租户用户（tenant user），后拆分为 TenantUser（可外可内）与 TenantMember，补「独立身份、不设独立密码」决定；后按主题拆为 plan/tokens/roles/identity/lifecycle 五文件，index 只留索引与状态
 - `data/intention` 新增 `tenants/index.md`：租户账号核心设计意图（避免个人拼盘、理清自然人与法人关系）、主账号问题（功能不过重与法人身份并存的平衡）与边界（租户用户不设独立密码）
 - `docs/specification` 新增 `definitions/index.md`：命名规则（本领域概念名不加领域前缀）与 User、Tenant、TenantUser 定义
